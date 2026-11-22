@@ -115,6 +115,7 @@
     "Ask anything. Use / for commands, @ files, & sessions, # issues…": "想问什么就问。/ 命令，@ 文件，& 会话，# 议题…",
     "Ask anything. Use / for commands, @ for files, & for sessions, # for issues…": "想问什么就问。/ 调出命令，@ 调出文件，& 调出会话，# 调出议题…",
     "Ask each time": "每次询问",
+    "Ask in Side chat": "在侧边聊天中提问",
     "Ask the model without adding the question or answer to this session.": "向模型提问，但不把问题和回答记进本会话。",
     "Ask this project to put recurring work on a schedule, like a morning digest or a weekly report.": "让这个项目把重复性工作排上日程，比如每天早上出一份摘要，或者每周一份报告。",
     "Assigned to me": "指派给我",
@@ -179,6 +180,7 @@
     "Build, test, and deploy hosted agents with Microsoft Foundry.": "用 Microsoft Foundry 构建、测试并部署托管智能体。",
     "Built-in": "内置",
     "Built-in, Plugin-contributed": "内置、插件提供",
+    "C. Type your answer": "C. 输入你的答案",
     "CLI commands finish running": "CLI 命令执行结束",
     "Cancel": "取消",
     "Cancelled": "已取消",
@@ -319,6 +321,7 @@
     "Copy option A": "复制选项 A",
     "Copy option B": "复制选项 B",
     "Copy option C": "复制选项 C",
+    "Copy option D": "复制选项 D",
     "Copy path": "复制路径",
     "Copy prompt handoff diagnostics": "复制提示交接诊断信息",
     "Copy selection": "复制选中内容",
@@ -419,6 +422,7 @@
     "Draft a product requirements doc with user stories and success metrics.": "写一份产品需求文档，包含用户故事和成功指标。",
     "Drop files here": "把文件拖到这里",
     "Duplicate": "创建副本",
+    "E. Type your answer": "E. 输入你的答案",
     "Early-access features that may change or be removed. Help shape the product by trying them out and sharing feedback.": "早期体验功能，可能变更或移除。欢迎试用并反馈，帮我们把产品做得更好。",
     "Edit": "编辑",
     "Edit message": "编辑消息",
@@ -707,6 +711,7 @@
     "New project": "新建项目",
     "New project, Ctrl + Alt + Shift + N": "新建项目，Ctrl + Alt + Shift + N",
     "New project, project options": "新建项目，项目选项",
+    "New project. Unread result": "新项目，有未读结果",
     "New session": "新建会话",
     "New session for Browser": "在浏览器中新建会话",
     "New session for Editor": "在编辑器中新建会话",
@@ -756,6 +761,7 @@
     "Open": "进行中",
     "Open URL from clipboard": "打开剪贴板中的网址",
     "Open a browser tab when Run output exposes a local URL.": "运行输出里出现本地网址时，自动打开浏览器标签页。",
+    "Open changes, Ctrl + Backslash": "打开更改，Ctrl + Backslash",
     "Open detail panel": "打开详情面板",
     "Open file": "打开文件",
     "Open in": "打开方式",
@@ -1827,6 +1833,10 @@
     [
       "^Daily$",
       "每天"
+    ],
+    [
+      "^([\\w.-]+), start session in$",
+      "在 $1 中开始会话"
     ]
   ],
   "context": [
@@ -2010,10 +2020,10 @@
   "_meta": {
     "author": "wusudewu",
     "patch": "GitHub Copilot 桌面端中文补丁",
-    "updated": "2026-11-21",
+    "updated": "2026-11-22",
     "counts": {
-      "dict": 1302,
-      "rules": 131,
+      "dict": 1308,
+      "rules": 132,
       "context": 6
     }
   }
