@@ -1,0 +1,7 @@
+﻿# 运行时产物（每次运行自动生成，不入库）
+patch-ui/inject.lock
+patch-ui/inject.state.json
+patch-ui/inject.log*
+patch-ui/misses.json
+*.results.json
+patch-ui/.reports/
