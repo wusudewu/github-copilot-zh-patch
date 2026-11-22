@@ -9,6 +9,8 @@
 | 界面汉化 | 应用界面文案变中文 | 运行时注入前端页面（WebView2 调试协议） |
 | 回答语言 | Copilot 用中文回答 | `%USERPROFILE%\.copilot\copilot-instructions.md` |
 
+![界面汉化示意](images/demo.png)
+
 ## 一、界面汉化
 
 ### 原理
