@@ -1,0 +1,22 @@
+{
+  "name": "github-copilot-zh-patch",
+  "version": "1.0.0",
+  "description": "GitHub Copilot 桌面端中文补丁：词表注入、实例锁与心跳、一键安装/卸载/恢复",
+  "private": true,
+  "license": "MIT",
+  "author": "wusudewu",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node patch-ui/selftest.mjs && node patch-ui/functest.mjs",
+    "selftest": "node patch-ui/selftest.mjs",
+    "functest": "node patch-ui/functest.mjs",
+    "report": "node patch-ui/report.mjs",
+    "audit": "node patch-ui/audit.mjs",
+    "glossary": "node patch-ui/glossary.mjs",
+    "typeset": "node patch-ui/typeset.mjs",
+    "coverage": "node patch-ui/coverage.mjs"
+  }
+}

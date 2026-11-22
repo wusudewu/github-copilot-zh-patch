@@ -107,6 +107,10 @@ node patch-ui\functest.mjs    # 应用功能：搜索、命令面板、模型设
 
 两者都以三态输出「通过 / 跳过 / 失败」，跳过表示该项在当前界面状态下无法驱动（例如找不到某个按钮），不算通过；结果分别写入 `patch-ui/test-results.json` 与 `patch-ui/functest-results.json`。
 
+## 参与贡献
+
+补词、报漏译、提建议都欢迎，见 [CONTRIBUTING.md](CONTRIBUTING.md)；版本沿革见 [CHANGELOG.md](CHANGELOG.md)。日常命令也可经包管理器入口运行：`npm run report|audit|glossary|typeset|coverage`，`npm test` 依次跑自测与功能测试（需应用正在运行且注入器已启动）。
+
 注意两份结果文件的字段不一样（历史原因，消费时要分开读）：`test-results.json` 每条是 `{ name, ok, detail }`；`functest-results.json` 每条是 `{ name, status, detail }`，`status` 取值 `pass` / `fail` / `skip`。
 
 ## 只有一份，就在这里
